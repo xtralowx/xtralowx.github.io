@@ -10,7 +10,7 @@
 body {
 	background-color: #010101;
 	color: white;
-	font-family: mono;
+	font-family: monospace;
 	display: flex;
 	flex-flow: column nowrap;
 	align-items: center;
@@ -40,8 +40,9 @@ h2 {
 section {
 	border: 1px solid var(--accent1);
 	border-radius: 5px;
-	padding: 5px 20px;
+	padding: 10px 20px;
 	margin-bottom: 30px;
+	min-height: 100px;
 }
 
 footer {
@@ -52,4 +53,22 @@ footer {
 
 img {
 	width: 240px;
+}
+
+header {
+	display: flex;
+	flex-flow: column nowrap;
+}
+
+header img {
+	align-self: center;
+	margin: 25px;
+}
+
+.gallery-section {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 50px;
 }
